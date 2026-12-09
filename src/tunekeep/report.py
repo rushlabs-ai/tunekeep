@@ -110,7 +110,7 @@ def _inventory(inv: dict[str, Any]) -> str:
     tiles = [
         ("Fine-tuned models", str(len(models)), "found for this key"),
         ("Days left", str(min(alive)) if alive else "–", "until the first shutdown"),
-        ("Training ends", training_ends or "–", "last day for new fine-tuning jobs"),
+        ("Training ends", training_ends or "–", "no new fine-tuning jobs from this date"),
     ]
     rows = "".join(
         f"<tr><td class=\"mono\">{e(m['id'])}</td><td>{e(m.get('shutdown_date') or '–')}</td>"

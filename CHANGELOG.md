@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- OpenAI moved the cutoff for new self-serve fine-tuning jobs from 6 January 2027 to 15 December 2026.
+  `inventory` and `report` now show 2026-12-15, and the report says jobs stop on that date instead of
+  calling it the last day for new jobs.
+
 ## 0.2.2
 
 - Security: the retrain kit's GGUF step no longer uses llama.cpp's own pins (transformers 4.57.6,
