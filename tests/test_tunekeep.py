@@ -69,6 +69,12 @@ class InventoryTests(unittest.TestCase):
             self.assertIn("file-train-0", text)
             self.assertIn("tunekeep record --model", text)
 
+    def test_reports_openai_training_cutoff(self):
+        # OpenAI moved the cutoff for new self-serve fine-tuning jobs from 2027-01-06 to 2026-12-15.
+        with FakeOpenAI() as fake, tempfile.TemporaryDirectory() as tmp:
+            inv = collect(client_for(fake), Path(tmp), download=False)
+            self.assertEqual(inv["training_ends"], "2026-12-15")
+
     def test_falls_back_to_table_without_shutdown_field(self):
         with FakeOpenAI(shutdown_field=False) as fake, tempfile.TemporaryDirectory() as tmp:
             inv = collect(client_for(fake), Path(tmp), download=False)

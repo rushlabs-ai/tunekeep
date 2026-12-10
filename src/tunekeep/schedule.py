@@ -15,8 +15,9 @@ import datetime as dt
 
 DEPRECATIONS_URL = "https://developers.openai.com/api/docs/deprecations"
 
-# Last day OpenAI accepts new fine-tuning jobs for remaining customers.
-TRAINING_ENDS = dt.date(2027, 1, 6)
+# From this date OpenAI accepts no new self-serve fine-tuning jobs. Moved up from
+# 2027-01-06 (deprecations page, "Update to OpenAI's self-serve fine-tuning", checked 2026-12-09).
+TRAINING_ENDS = dt.date(2026, 12, 15)
 
 # Base model id -> shutdown date (OpenAI). Fine-tunes follow their base model.
 OPENAI_SHUTDOWNS: dict[str, dt.date] = {

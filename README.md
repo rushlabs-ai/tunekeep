@@ -5,7 +5,7 @@
 Keep a fine-tuned model working after its provider retires the base model.
 
 OpenAI shuts down fine-tuned **gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini** models on
-**14 January 2027**, and stops new fine-tuning jobs on **6 January 2027**. The named replacement,
+**14 January 2027**, and stops new fine-tuning jobs on **15 December 2026** (moved up from 6 January). The named replacement,
 `gpt-6-luna`, cannot be fine-tuned. Once a model is gone, so is the only exact record of how it behaved.
 
 tunekeep helps you get out in time:
@@ -38,7 +38,7 @@ tunekeep inventory
 
 ```text
 Fine-tuned models: 1 (plus 1 checkpoint)
-New fine-tuning jobs stop on 2027-01-06 (60 days).
+New fine-tuning jobs stop on 2026-12-15 (38 days).
 
 MODEL                                   SHUTS DOWN   DAYS LEFT  SOURCE
 ft:gpt-4o-mini-2024-07-18:acme::AbC123  2027-01-14   68         api
