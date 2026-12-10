@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.3
 
 - OpenAI moved the cutoff for new self-serve fine-tuning jobs from 6 January 2027 to 15 December 2026.
   `inventory` and `report` now show 2026-12-15, and the report says jobs stop on that date instead of
